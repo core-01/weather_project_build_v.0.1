@@ -1,0 +1,1 @@
+export default function Err(){return <div>Error</div>}

@@ -1,0 +1,1 @@
+export default function WeatherMetrics(){return <div>Metrics</div>}

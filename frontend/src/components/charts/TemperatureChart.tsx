@@ -1,0 +1,1 @@
+export default function TempChart(){return <div>TempChart</div>}

@@ -1,0 +1,1 @@
+export default function UVChart(){return <div>UVChart</div>}

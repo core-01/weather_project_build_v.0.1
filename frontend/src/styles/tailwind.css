@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* small helpers */
+.dark .dark\:bg-slate-900 { background-color: #0f172a }

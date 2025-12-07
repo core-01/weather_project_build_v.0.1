@@ -1,0 +1,1 @@
+export default function PreChart(){return <div>PrecipChart</div>}
